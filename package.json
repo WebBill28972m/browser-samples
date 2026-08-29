@@ -1,0 +1,19 @@
+{
+  "name": "gsuite-browser-samples",
+  "version": "1.0.0",
+  "description": "Browser samples for G Suite (Google Workspace) API docs.",
+  "private": true,
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gsuitedevs/browser-samples.git"
+  },
+  "scripts": {
+    "lint": "htmllint \"!(node_modules)/**/*.html\"",
+    "serve": "http-server -p 8000 -c-1"
+  },
+  "devDependencies": {
+    "htmllint-cli": "0.0.7",
+    "http-server": "14.1.1"
+  }
+}
