@@ -1,3 +1,7 @@
+# Node
+node_modules/
+npm-debug.log*
+
 # General
 .DS_Store
 .AppleDouble
